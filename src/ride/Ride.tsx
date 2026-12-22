@@ -161,10 +161,10 @@ export default function Ride({ onFail }: { onFail: () => void }) {
         </Stop>
 
         <Stop id="projects" hold={0.9}>
-          <h2>Financial AI Assistant</h2>
+          <h2>Agentic Financial Planning &amp; Simulation Platform</h2>
           <p>
-            Ask “Can I afford this?” by text or voice. An AI agent picks the tool and tested Python does the maths. Change the question
-            and watch 24 months of savings react.
+            Ask “Can I afford this?” by text or voice. An AI agent picks the tool and tested Python does the maths.
+            <span className="wide-only"> Change the question and watch 24 months of savings react.</span>
           </p>
           <div className="budget">
             <div className="chips" role="group" aria-label="Choose an expense">
@@ -196,13 +196,13 @@ export default function Ride({ onFail }: { onFail: () => void }) {
           </ul>
           <div className="actions">
             <Out className="button" href={financialAgent.demoUrl}>Open the live app<ExternalLink aria-hidden /></Out>
-            <Out href={financialAgent.repoUrl}><Github aria-hidden />Code<span className="sr-only"> for Financial AI Assistant</span></Out>
+            <Out href={financialAgent.repoUrl}><Github aria-hidden />Code<span className="sr-only"> for Agentic Financial Planning &amp; Simulation Platform</span></Out>
           </div>
           <p className="fine wide-only">{financialAgent.stack.join(', ')}</p>
         </Stop>
 
         <Stop hold={3.4}>
-          <h2>AI KYC verification</h2>
+          <h2>AI-Assisted KYC Verification System</h2>
           <p>Follow one sample ID through the checks. The model makes one judgement, and code surrounds it on both sides.</p>
           <div className="now">
             {current ? (
@@ -214,7 +214,7 @@ export default function Ride({ onFail }: { onFail: () => void }) {
               <ul>{kyc.outcomes.map((o) => <li key={o.name}><b>{o.name}.</b> {o.detail}.</li>)}</ul>
             )}
           </div>
-          <div className="actions"><Out href={kyc.repoUrl}><Github aria-hidden />Code<span className="sr-only"> for AI KYC verification</span></Out></div>
+          <div className="actions"><Out href={kyc.repoUrl}><Github aria-hidden />Code<span className="sr-only"> for AI-Assisted KYC Verification System</span></Out></div>
           <p className="fine">{kyc.stack.join(', ')}</p>
         </Stop>
 

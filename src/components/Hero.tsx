@@ -24,7 +24,7 @@ export default function Hero() {
         <div>
           <AffordabilityDemo />
           <p className="demo-caption">
-            Try it. This is the calculation engine from my <a href="#projects">Financial AI Assistant</a>, running in your browser.{' '}
+            Try it. This is the calculation engine from my <a href="#projects">Agentic Financial Planning &amp; Simulation Platform</a>, running in your browser.{' '}
             <span className="by-model">Violet</span> is the model’s job, <span className="by-code">cyan</span> is checked code.
           </p>
         </div>
