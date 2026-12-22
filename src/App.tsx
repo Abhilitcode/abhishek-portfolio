@@ -1,33 +1,20 @@
-import BackgroundGlow from '@/components/layout/BackgroundGlow';
-import Footer from '@/components/layout/Footer';
-import Navbar from '@/components/layout/Navbar';
-import Achievements from '@/components/sections/Achievements';
-import About from '@/components/sections/About';
-import Contact from '@/components/sections/Contact';
-import Education from '@/components/sections/Education';
-import Experience from '@/components/sections/Experience';
-import Hero from '@/components/sections/Hero';
-import Projects from '@/components/sections/Projects';
-import Skills from '@/components/sections/Skills';
+import Background from '@/components/Background';
+import Contact from '@/components/Contact';
+import Header from '@/components/Header';
+import Hero from '@/components/Hero';
+import Projects from '@/components/Projects';
 
-function App() {
+export default function App() {
   return (
-    <div className="relative min-h-screen overflow-x-hidden">
-      <BackgroundGlow />
-      <Navbar />
+    <>
+      <a href="#projects" className="skip">Skip to projects</a>
+      <Header />
       <main>
         <Hero />
-        <About />
-        <Skills />
         <Projects />
-        <Experience />
-        <Education />
-        <Achievements />
-        <Contact />
+        <Background />
       </main>
-      <Footer />
-    </div>
+      <Contact />
+    </>
   );
 }
-
-export default App;
