@@ -15,7 +15,7 @@ export default function Projects() {
       <div className="wrap">
         <article className="flagship">
           <div>
-            <h2>Financial AI Assistant</h2>
+            <h2>Agentic Financial Planning &amp; Simulation Platform</h2>
             <p>
               A new EMI, a big purchase or a rent increase changes your savings for months, and it’s hard to see how. Ask in plain
               English or by voice, and the assistant answers with a month-by-month projection.
@@ -28,7 +28,7 @@ export default function Projects() {
               <a className="button" href={financialAgent.demoUrl} target="_blank" rel="noopener noreferrer">
                 Open the live app<ExternalLink aria-hidden />
               </a>
-              <RepoLink href={financialAgent.repoUrl} name="Financial AI Assistant" />
+              <RepoLink href={financialAgent.repoUrl} name="Agentic Financial Planning & Simulation Platform" />
             </div>
             <Stack items={financialAgent.stack} />
           </div>
@@ -41,13 +41,13 @@ export default function Projects() {
 
         <article className="kyc">
           <div className="kyc-head">
-            <h2>AI KYC verification</h2>
+            <h2>AI-Assisted KYC Verification System</h2>
             <div>
               <p>
                 Checking identities by hand is slow and inconsistent. This runs the same checks on every ID and video, then explains its
                 decision with evidence. The model makes one judgement, and code surrounds it on both sides.
               </p>
-              <RepoLink href={kyc.repoUrl} name="AI KYC verification" />
+              <RepoLink href={kyc.repoUrl} name="AI-Assisted KYC Verification System" />
             </div>
           </div>
           <ol className="pipeline">
